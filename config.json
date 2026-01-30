@@ -1,0 +1,14 @@
+{
+  "tracking": {
+    "script": "https://ih.daloryvax.online/track.js?rtkcmpid=697cd3c56dc12189456f41cc"
+  },
+  "vsl": {
+    "clickUrl": "https://ih.daloryvax.online/click",
+    "playerId": "vid-696102c1b6d47b6369497e8c",
+    "playerScript": "https://scripts.converteai.net/0c720c90-e7e2-43bb-bf68-a9f95307d607/players/696102c1b6d47b6369497e8c/v4/player.js",
+    "smartPlayerScript": "https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js"
+  },
+  "cta": {
+    "delay": 1671000
+  }
+}
